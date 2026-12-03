@@ -1,0 +1,25 @@
+body {
+    font-family: "Times New Roman", serif;
+    margin: 20px 40px;
+}
+
+#element3,
+.element4 {
+    cursor: pointer;
+    padding: 3px;
+}
+
+.buttons {
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+
+.buttons button {
+    padding: 6px 14px;
+    margin-right: 5px;
+    cursor: pointer;
+    transition: transform 0.25s ease;
+}
+.buttons button:hover  {
+    transform: scale(1.15);
+}
