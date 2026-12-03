@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="таблиці, CSS, transform, position">
+    <meta name="description" content="Лабораторна робота №2. Таблиці в HTML-5 та зображення засобами CSS-3">
+    <title>Горішній М.С., ІА-42, Лаб. №2, Варіант 2</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- стилі для завдання 1 (таблиця) - в цьому ж файлі, як в завданні -->
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 600px;
+            margin-bottom: 30px;
+        }
+
+        td {
+            border: 2px solid #333;
+            height: 30px;
+            padding: 5px;
+            text-align: center;
+        }
+
+        /* варіант 2 -> nn = 02 */
+        .row1 {
+            background-color: #028f8f;
+            color: #ffffff;
+        }
+
+        .row2 {
+            background-color: #f5f502;
+            color: #1a1a1a;
+        }
+
+        /* при наведенні кольори міняються на протилежні */
+        .row1:hover {
+            background-color: #f5f502;
+            color: #1a1a1a;
+        }
+
+        .row2:hover {
+            background-color: #028f8f;
+            color: #ffffff;
+        }
+    </style>
+</head>
+<body>
+
+    <h3>Завдання 1. Таблиця</h3>
+
+    <table>
+        <tr class="row1">
+            <td rowspan="3">Горішній</td>
+            <td>Максим</td>
+            <td rowspan="3">Сергійович</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr class="row2">
+            <td>ІА-42</td>
+            <td colspan="2">Лабораторна №2</td>
+            <td>Варіант 2</td>
+        </tr>
+    </table>
+
+    <h3>Завдання 2. Зображення</h3>
+
+    <p>1) За допомогою position:</p>
+    <div class="flag">
+        <div class="cross-v"></div>
+        <div class="cross-h"></div>
+    </div>
+
+    <p>2) За допомогою transform:</p>
+    <div class="flag">
+        <div class="bar"></div>
+        <div class="bar bar-rotate"></div>
+    </div>
+
+</body>
+</html>

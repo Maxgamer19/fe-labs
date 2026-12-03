@@ -1,0 +1,49 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+.flag {
+    position: relative;
+    width: 200px;
+    height: 200px;
+    background-color: #cc0000;
+    margin-bottom: 20px;
+}
+
+/*через position*/
+.cross-v {
+    position: absolute;
+    top: 40px;
+    left: 80px;
+    width: 40px;
+    height: 120px;
+    background-color: white;
+    border-radius: 4px;
+}
+
+.cross-h {
+    position: absolute;
+    top: 80px;
+    left: 40px;
+    width: 120px;
+    height: 40px;
+    background-color: white;
+    border-radius: 4px;
+}
+
+/* через трансформ */
+.bar {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 120px;
+    height: 40px;
+    background-color: white;
+    border-radius: 4px;
+    transform: translate(-50%, -50%);
+}
+
+.bar-rotate {
+    transform: translate(-50%, -50%) rotate(90deg);
+}
