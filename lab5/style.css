@@ -1,0 +1,62 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+}
+
+.container {
+    display: flex;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+.form-block {
+    width: 320px;
+}
+
+#myForm input {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+}
+
+#myForm input.error {
+    border-color: red;
+    background-color: #ffe5e5;
+}
+
+#myForm button {
+    width: 100%;
+    padding: 8px;
+    cursor: pointer;
+}
+
+#errorText {
+    color: red;
+    font-size: 14px;
+}
+
+#palette {
+    vertical-align: middle;
+    margin-bottom: 10px;
+}
+
+#myTable {
+    border-collapse: collapse;
+}
+
+#myTable td {
+    width: 45px;
+    height: 45px;
+    border: 1px solid #555;
+    text-align: center;
+    font-weight: bold;
+    user-select: none;
+}
+
+#myTable td.variant {
+    cursor: pointer;
+}

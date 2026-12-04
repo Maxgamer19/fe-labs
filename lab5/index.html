@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Горішній М.С., ІА-42, Лаб. №5, Варіант 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="form-block">
+            <h3>Форма для заповнення</h3>
+            <form id="myForm">
+                <input type="text" id="pib" placeholder="ПІБ (Іваненко І.І.)">
+                <input type="text" id="group" placeholder="Група (ІА-42)">
+                <input type="text" id="phone" placeholder="Телефон 097-123-45-67">
+                <input type="text" id="idcard" placeholder="ID-card (АБ №123456)">
+                <input type="text" id="faculty" placeholder="Факультет (ФІОТ)">
+                <button type="submit">Перевірити</button>
+            </form>
+            <p id="errorText"></p>
+        </div>
+        <div class="table-block">
+            <h3>Таблиця 6х6</h3>
+            <label>Колір з палітри: <input type="color" id="palette" value="#ff0000"></label>
+            <table id="myTable"></table>
+        </div>
+    </div>
+    <script src="script.js"></script>
+
+</body>
+</html>
